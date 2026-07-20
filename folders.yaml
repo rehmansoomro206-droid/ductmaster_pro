@@ -1,0 +1,32 @@
+rootFolders:
+  - key: folder_pages
+    name: pages
+  - key: folder_components
+    name: components
+widgetClassKeyToFolderKey:
+  Scaffold_scaffold1_0: folder_pages
+  Scaffold_scaffold2_102: folder_pages
+  Scaffold_scaffold3_188: folder_pages
+  Scaffold_scaffold4_286: folder_pages
+  Scaffold_scaffold5_372: folder_pages
+  Scaffold_scaffold6_446: folder_pages
+  ComponentRoot_node_8: folder_components
+  ComponentRoot_node_26: folder_components
+  ComponentRoot_node_46: folder_components
+  ComponentRoot_node_78: folder_components
+  ComponentRoot_node_85: folder_components
+  ComponentRoot_node_84: folder_components
+  ComponentRoot_node_122: folder_components
+  ComponentRoot_node_141: folder_components
+  ComponentRoot_node_210: folder_components
+  ComponentRoot_node_250: folder_components
+  ComponentRoot_node_311: folder_components
+  ComponentRoot_node_323: folder_components
+  ComponentRoot_node_361: folder_components
+  ComponentRoot_node_382: folder_components
+  ComponentRoot_node_402: folder_components
+  ComponentRoot_node_435: folder_components
+  ComponentRoot_node_458: folder_components
+  ComponentRoot_node_469: folder_components
+  ComponentRoot_node_463: folder_components
+  ComponentRoot_node_507: folder_components
